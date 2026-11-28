@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.png" alt="Parth Mishra — Software Engineering, AI Research and Computer Systems; ASCII portrait" width="100%" />
+  <img src="./profile-header.png" alt="Parth Mishra — Software Engineering, AI Research and Computer Systems; ASCII portrait" width="100%" />
 </p>
 
 <p align="center">
