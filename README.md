@@ -103,9 +103,6 @@ Five-view ECG classifier and domain adaptation study: 0.921 macro AUROC and 0.81
 
 ## GitHub Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=pm2m1&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=58a6ff&amp;point=79c0ff&amp;hide_border=true&amp;area=true&amp;custom_title=Recent%20contributions" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pm2m1&amp;bg_color=ffffff&amp;color=24292f&amp;line=0969da&amp;point=0550ae&amp;hide_border=true&amp;area=true&amp;custom_title=Recent%20contributions" alt="Recent GitHub contribution activity" width="100%" />
-</picture>
+[View my GitHub contribution calendar and recent activity](https://github.com/pm2m1#js-contribution-activity)
 
 [Repositories](https://github.com/pm2m1?tab=repositories) · [Contribution history](https://github.com/pm2m1?tab=overview#user-activity-overview) · [Stars](https://github.com/pm2m1?tab=stars)
