@@ -32,7 +32,7 @@
 }
 ```
 
-## Selected Projects
+## My Projects
 
 **[DeploySpecter](https://github.com/pm2m1/deployspecter)**  
 Detects data corruption during mixed-version rolling deployments using bounded transaction interleavings, independent correctness oracles and reproducible counterexamples. Reproduced four upstream defects in non-blind research.
