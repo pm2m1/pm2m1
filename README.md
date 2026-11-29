@@ -1,14 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portrait-transparent-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./portrait-transparent-light.svg" />
-    <img src="./portrait-transparent-dark.svg" width="340" alt="ASCII portrait of Parth Mishra" />
-  </picture>
+  <img src="./wow-identity.gif" width="480" alt="Parth Mishra — animated ASCII name and portrait" />
 </p>
-
-<h1 align="center">Parth Mishra</h1>
-<p align="center">Software Engineering · AI Research · Computer Systems<br />
-NIT Warangal · Ex-Amazon SDE Intern</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/parthmishra1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik00IDloNHYxMkg0ek02IDNhMi4zIDIuMyAwIDEgMCAwIDQuNkEyLjMgMi4zIDAgMCAwIDYgM3pNMTEgOWg0djEuN2MuOS0xLjMgMi4xLTIgMy43LTIgMy4xIDAgNC4zIDIgNC4zIDVWMjFoLTR2LTYuMmMwLTEuNy0uNS0yLjYtMS44LTIuNi0xLjUgMC0yLjIgMS0yLjIgMi42VjIxaC00eiIvPjwvc3ZnPg%3D%3D&amp;logoColor=white" alt="LinkedIn" /></a>
