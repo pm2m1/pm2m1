@@ -37,26 +37,42 @@
 **[DeploySpecter](https://github.com/pm2m1/deployspecter)**  
 Detects data corruption during mixed-version rolling deployments using bounded transaction interleavings, independent correctness oracles and reproducible counterexamples. Reproduced four upstream defects in non-blind research.
 
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+
 **[Who Wins the Conflict?](https://github.com/pm2m1/who-wins-the-conflict)**  
 Preregistered evidence-adoption study across four LLMs and 4,197 unique generations. Changing only the source label increased corrective-evidence adoption from 58.3% to 83.3% on 96 fresh Qwen items.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/LLM%20Evaluation-6652A3?style=flat-square" alt="LLM Evaluation" /> <img src="https://img.shields.io/badge/Statistics-315D63?style=flat-square" alt="Statistics" />
 
 **[Telemedicine Backend](https://github.com/pm2m1/telemed-postgres-backend)**  
 Database-first scheduling backend with GiST exclusion constraints, row-level security and Flyway migrations. Concurrent booking integrity verified by a two-session race test.
 
+<img src="https://img.shields.io/badge/Java-E76F00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-548C20?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&amp;logo=flyway&amp;logoColor=white" alt="Flyway" />
+
 **[Axiom — Math Tutor](https://github.com/pm2m1/axiom-math-tutor)**  
 Research-oriented tutor separating retrieval, mathematical reasoning, deterministic verification and tutoring policy, with benchmarked retrieval and misconception-aware hints.
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Qdrant-BB275E?style=flat-square" alt="Qdrant" /> <img src="https://img.shields.io/badge/LangGraph-315D63?style=flat-square&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/SymPy-3B5526?style=flat-square&amp;logo=sympy&amp;logoColor=white" alt="SymPy" />
 
 **[FPGA Block-Adaptive Canny](https://github.com/pm2m1/fpga-block-adaptive-canny)**  
 Streaming image edge detection with fixed-point CORDIC and local adaptive thresholds. Passed 100 MHz routed static timing and 614,400 core-regression pixels with zero mismatches; physical board validation not performed.
 
+<img src="https://img.shields.io/badge/Verilog-7357A8?style=flat-square" alt="Verilog" /> <img src="https://img.shields.io/badge/Artix--7-A42126?style=flat-square&amp;logo=amd&amp;logoColor=white" alt="Artix-7" /> <img src="https://img.shields.io/badge/Vivado-8A2435?style=flat-square" alt="Vivado" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+
 **[FaultScope-Ascon](https://github.com/pm2m1/faultscope-ascon)**  
 Pre-silicon fault injection and temporal-recomputation evaluation for Ascon-AEAD128. Detected 93/93 applied faults under clean replay, with limitations exposed under adversarial replay.
+
+<img src="https://img.shields.io/badge/SystemVerilog-7357A8?style=flat-square" alt="SystemVerilog" /> <img src="https://img.shields.io/badge/Verilator-364152?style=flat-square" alt="Verilator" /> <img src="https://img.shields.io/badge/Yosys-405B75?style=flat-square" alt="Yosys" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
 
 **[Authorization Guard Interpretability](https://github.com/pm2m1/authorization-guard-interpretability)**  
 Exploratory authorization reasoning and activation probing on 864 synthetic items. Conflict was decodable, but probes did not establish incremental error-prediction value over construction-aware baselines.
 
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/Qwen-6652A3?style=flat-square" alt="Qwen" />
+
 **[Multi-View ECG Learning](https://github.com/pm2m1/dmvmat-ecg)**  
 Five-view ECG classifier and domain adaptation study: 0.921 macro AUROC and 0.814 macro AP on PTB-XL with 212K parameters. Selective adaptation did not outperform full fine-tuning.
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/CNNs-6652A3?style=flat-square" alt="CNNs" /> <img src="https://img.shields.io/badge/Signal%20Processing-315D63?style=flat-square" alt="Signal Processing" />
 
 [View all repositories →](https://github.com/pm2m1?tab=repositories)
 
