@@ -79,23 +79,19 @@ Five-view ECG classifier and domain adaptation study: 0.921 macro AUROC and 0.81
 ## Tech Stack
 
 **Languages & HDL**  
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts" alt="Python, Java, C++, C, JavaScript, TypeScript" height="40" />  
-`SQL` `Verilog` `SystemVerilog`
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts" alt="Python, Java, C++, C, JavaScript, TypeScript" height="40" />&nbsp; <img src="https://api.iconify.design/lucide/database.svg?color=%2369B8E7" alt="SQL" title="SQL" height="40" width="40" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/verilog/verilog-original.svg" alt="Verilog" title="Verilog" height="40" width="40" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/systemverilog/systemverilog-original.svg" alt="SystemVerilog" title="SystemVerilog" height="40" width="40" />
 
 **Backend & Databases**  
-<img src="https://skillicons.dev/icons?i=spring,fastapi,graphql,postgres,redis,sqlite" alt="Spring Boot, FastAPI, GraphQL, PostgreSQL, Redis, SQLite" height="40" />  
-`Flyway` `Qdrant` `REST APIs`
+<img src="https://skillicons.dev/icons?i=spring,fastapi,graphql,postgres,redis,sqlite" alt="Spring Boot, FastAPI, GraphQL, PostgreSQL, Redis, SQLite" height="40" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/flyway/flyway-original.svg" alt="Flyway" title="Flyway" height="40" width="40" />&nbsp; <img src="https://api.iconify.design/simple-icons/qdrant.svg?color=%23E94B77" alt="Qdrant" title="Qdrant" height="40" width="40" />&nbsp; <img src="https://api.iconify.design/lucide/network.svg?color=%2379C6C4" alt="REST APIs" title="REST APIs" height="40" width="40" />
 
 **AI/ML & Scientific Computing**  
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,matlab" alt="PyTorch, scikit-learn, MATLAB" height="40" />  
-`NumPy` `Pandas` `Hugging Face` `LangGraph` `Ollama` `SymPy`
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,matlab" alt="PyTorch, scikit-learn, MATLAB" height="40" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" height="40" width="40" />&nbsp; <img src="https://api.iconify.design/simple-icons/pandas.svg?color=%23A597EC" alt="Pandas" title="Pandas" height="40" width="40" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/huggingface/huggingface-original.svg" alt="Hugging Face" title="Hugging Face" height="40" width="40" />&nbsp; <img src="https://api.iconify.design/simple-icons/langgraph.svg?color=%2386D6C6" alt="LangGraph" title="LangGraph" height="40" width="40" />&nbsp; <img src="https://api.iconify.design/simple-icons/ollama.svg?color=%23E8E8E8" alt="Ollama" title="Ollama" height="40" width="40" />&nbsp; <img src="https://api.iconify.design/simple-icons/sympy.svg?color=%2383C96A" alt="SymPy" title="SymPy" height="40" width="40" />
 
 **Hardware & EDA**  
-`Vivado` `Artix-7 FPGA` `Verilator` `Yosys` `ANSYS HFSS`
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/50/AMD_Vivado_logo.svg" alt="Vivado" title="Vivado" height="32" />&nbsp; <img src="https://api.iconify.design/lucide/cpu.svg?color=%23E56F78" alt="Artix-7 FPGA" title="Artix-7 FPGA" height="40" width="40" />&nbsp; <img src="https://raw.githubusercontent.com/verilator/verilator/master/docs/_static/verilator_logo.png" alt="Verilator" title="Verilator" height="32" />&nbsp; <img src="https://raw.githubusercontent.com/YosysHQ/yosys/main/docs/source/_static/logo.png" alt="Yosys" title="Yosys" height="32" />&nbsp; <img src="https://api.iconify.design/simple-icons/ansys.svg?color=%23FFB71B" alt="ANSYS HFSS" title="ANSYS HFSS" height="40" width="40" />
 
 **DevOps & Developer Tools**  
-<img src="https://skillicons.dev/icons?i=docker,aws,git,github,githubactions,linux,apple,vscode" alt="Docker, AWS, Git, GitHub, GitHub Actions, Linux, macOS, VS Code" height="40" />  
-`pytest` `uv` `Hypothesis`
+<img src="https://skillicons.dev/icons?i=docker,aws,git,github,githubactions,linux,apple,vscode" alt="Docker, AWS, Git, GitHub, GitHub Actions, Linux, macOS, VS Code" height="40" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/pytest/pytest-original.svg" alt="pytest" title="pytest" height="40" width="40" />&nbsp; <img src="https://api.iconify.design/simple-icons/uv.svg?color=%23D9A5F4" alt="uv" title="uv" height="40" width="40" />&nbsp; <img src="https://api.iconify.design/simple-icons/hypothesis.svg?color=%23E66C72" alt="Hypothesis" title="Hypothesis" height="40" width="40" />
 
 **Frontend**  
 <img src="https://skillicons.dev/icons?i=react,vite,html,css" alt="React, Vite, HTML, CSS" height="40" />
