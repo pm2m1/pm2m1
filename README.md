@@ -1,6 +1,14 @@
 <p align="center">
-  <img src="./wow-identity.gif" width="480" alt="Parth Mishra — animated ASCII name and portrait" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./portrait-transparent-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./portrait-transparent-light.svg" />
+    <img src="./portrait-transparent-dark.svg" width="340" alt="ASCII portrait of Parth Mishra" />
+  </picture>
 </p>
+
+<h1 align="center">Parth Mishra</h1>
+<p align="center">Software Engineering · AI Research · Computer Systems<br />
+NIT Warangal · Ex-Amazon SDE Intern</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/parthmishra1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik00IDloNHYxMkg0ek02IDNhMi4zIDIuMyAwIDEgMCAwIDQuNkEyLjMgMi4zIDAgMCAwIDYgM3pNMTEgOWg0djEuN2MuOS0xLjMgMi4xLTIgMy43LTIgMy4xIDAgNC4zIDIgNC4zIDVWMjFoLTR2LTYuMmMwLTEuNy0uNS0yLjYtMS44LTIuNi0xLjUgMC0yLjIgMS0yLjIgMi42VjIxaC00eiIvPjwvc3ZnPg%3D%3D&amp;logoColor=white" alt="LinkedIn" /></a>
@@ -102,5 +110,10 @@ Five-view ECG classifier and domain adaptation study: 0.921 macro AUROC and 0.81
 - Amateur boxing — District-level championship silver medalist
 
 ## GitHub Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=pm2m1&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=58a6ff&amp;point=79c0ff&amp;hide_border=true&amp;area=true&amp;custom_title=Recent%20contributions" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pm2m1&amp;bg_color=ffffff&amp;color=24292f&amp;line=0969da&amp;point=0550ae&amp;hide_border=true&amp;area=true&amp;custom_title=Recent%20contributions" alt="Recent GitHub contribution activity" width="100%" />
+</picture>
 
 [Repositories](https://github.com/pm2m1?tab=repositories) · [Contribution history](https://github.com/pm2m1?tab=overview#user-activity-overview) · [Stars](https://github.com/pm2m1?tab=stars)
