@@ -1,19 +1,13 @@
-<p align="center">
-  <img src="./profile-header.png" alt="Parth Mishra — Software Engineering, AI Research and Computer Systems; ASCII portrait" width="100%" />
-</p>
+<p align="center"><sub>W O W &nbsp; / &nbsp; P M 2 M 1 &nbsp; / &nbsp; E N G I N E E R I N G</sub></p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/parthmishra1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mishraparth787@gmail.com"><img src="https://img.shields.io/badge/Email-192C40?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/pm2m1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+<p align="center"><img src="./wow-identity.gif" width="100%" alt="Parth Mishra — animated ASCII wordmark and portrait" /></p>
 
-<p align="center"><b>Ex-SDE Intern @ Amazon · ECE @ NIT Warangal ('27)</b><br />
-Building reliable software, evaluating intelligent systems, and exploring the hardware beneath them.</p>
+<p align="center"><b>Software engineering · AI research · Computer systems</b><br/>NIT Warangal ('27) · Ex-Amazon SDE Intern</p>
+<p align="center"><a href="https://www.linkedin.com/in/parthmishra1/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:mishraparth787@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://github.com/pm2m1?tab=repositories">Repositories</a></p>
 
----
+<p align="center"><sub>✦ ───────────────────────────────────────── ✦</sub></p>
 
-## About Me
+## Identity, with signal · About Me
 
 ```json
 {
@@ -56,74 +50,24 @@ Building reliable software, evaluating intelligent systems, and exploring the ha
 }
 ```
 
----
+<p align="center"><sub>✦ ───────────────────────────────────────── ✦</sub></p>
 
-## Featured Projects
+## What moves the work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pm2m1/deployspecter">DeploySpecter</a></h3>
-      <p>A PostgreSQL execution harness for finding data corruption during <b>mixed-version rolling deployments</b>. Explores bounded transaction interleavings, evaluates independent correctness oracles, and minimizes reproducible counterexamples. Supports AI-assisted and non-LLM test generation.</p>
-      <p><b>Evidence:</b> Four reproduced upstream defects in subsequent non-blind research.</p>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pm2m1/who-wins-the-conflict">Who Wins the Conflict?</a></h3>
-      <p>A preregistered investigation of how <b>source attribution and parametric preferences</b> affect LLM evidence adoption, holding evidence content constant.</p>
-      <p><b>Evidence:</b> 4 open LLMs, 4,197 unique generations. On 96 fresh Qwen items, changing the source alone raised corrective-evidence adoption from 58.3% to 83.3%.</p>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/LLM_Evaluation-6652A3?style=flat-square" alt="LLM evaluation" /></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pm2m1/telemed-postgres-backend">Telemedicine Backend</a></h3>
-      <p>A database-first backend with <b>concurrency-safe appointment scheduling</b>, GiST exclusion constraints, PL/pgSQL workflows, row-level security, Flyway migrations and a Spring Boot API.</p>
-      <p><b>Evidence:</b> Two-session concurrency race testing verifies the database booking invariant.</p>
-      <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pm2m1/axiom-math-tutor">Axiom — Math Tutor</a></h3>
-      <p>A research-oriented mathematics tutor separating <b>reasoning, deterministic verification and tutoring policy</b>. Implements benchmarked retrieval, LangGraph orchestration, SymPy verification and misconception-aware hints.</p>
-      <p><b>Evidence:</b> BM25, dense and hybrid retrieval baselines; deterministic checks for supported mathematical tasks.</p>
-      <p><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Qdrant-BB275E?style=flat-square" alt="Qdrant" /> <img src="https://img.shields.io/badge/SymPy-3B5526?style=flat-square&logo=sympy&logoColor=white" alt="SymPy" /> <img src="https://img.shields.io/badge/LangGraph-315D63?style=flat-square" alt="LangGraph" /></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pm2m1/fpga-block-adaptive-canny">FPGA Block-Adaptive Canny</a></h3>
-      <p>A streaming edge detector for <b>Xilinx Artix-7</b>, with fixed-point CORDIC, non-maximum suppression and block-local histogram-based thresholding.</p>
-      <p><b>Evidence:</b> 100 MHz routed static timing passed; 614,400 pixels with zero mismatches in the final core regression. Physical board validation not performed.</p>
-      <p><img src="https://img.shields.io/badge/Verilog-7357A8?style=flat-square" alt="Verilog" /> <img src="https://img.shields.io/badge/Artix--7-E1262C?style=flat-square" alt="Artix-7" /> <img src="https://img.shields.io/badge/Vivado-8A2435?style=flat-square" alt="Vivado" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pm2m1/faultscope-ascon">FaultScope-Ascon</a></h3>
-      <p>A pre-silicon evaluation workbench for <b>Ascon-AEAD128</b>, connecting synthesizable SystemVerilog, a Python reference, deterministic fault campaigns and temporal recomputation.</p>
-      <p><b>Evidence:</b> 93/93 applied faults detected in the clean-replay campaign; adversarial replay exposes countermeasure limitations.</p>
-      <p><img src="https://img.shields.io/badge/SystemVerilog-7357A8?style=flat-square" alt="SystemVerilog" /> <img src="https://img.shields.io/badge/Verilator-364152?style=flat-square" alt="Verilator" /> <img src="https://img.shields.io/badge/Yosys-405B75?style=flat-square" alt="Yosys" /></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pm2m1/authorization-guard-interpretability">Authorization Guard Interpretability</a></h3>
-      <p>Exploratory LLM safety research with a formal authorization oracle, internal activation probes, scenario-disjoint validation and answer-interface diagnostics.</p>
-      <p><b>Evidence:</b> 864 synthetic items on Qwen3.5-9B. Conflict is decodable, but probes did not establish incremental error-prediction value over construction-aware baselines.</p>
-      <p><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/Interpretability-6652A3?style=flat-square" alt="Interpretability" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pm2m1/dmvmat-ecg">Multi-View ECG Learning</a></h3>
-      <p>A five-view CNN for 12-lead ECG annotation classification and low-label population/hospital adaptation, evaluated on PTB-XL and CPSC.</p>
-      <p><b>Evidence:</b> 0.921 macro AUROC and 0.814 macro AP on PTB-XL with 212K parameters. Proposed selective adaptation did not beat full fine-tuning.</p>
-      <p><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/Signal_Processing-315D63?style=flat-square" alt="Signal processing" /> <img src="https://img.shields.io/badge/Deep_Learning-6652A3?style=flat-square" alt="Deep learning" /></p>
-    </td>
-  </tr>
-</table>
+![Experience highlights](./highlights.png)
 
-<p align="center"><a href="https://github.com/pm2m1?tab=repositories">Explore all repositories →</a></p>
+**Beyond engineering:** IEEE Student Body executive member · District-level boxing silver medalist.
 
----
+<p align="center"><sub>✦ ───────────────────────────────────────── ✦</sub></p>
 
-## Tech Stack
+## The tools behind the signal
+
+![Technology stack](./stack.png)
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,spring,fastapi,graphql,postgres,redis,sqlite,pytorch,sklearn,matlab,docker,git,githubactions,linux,react,vite&perline=11" alt="Technology icons"/></p>
+
+<details>
+<summary>Full technology inventory</summary>
 
 **Languages & HDL**
 
@@ -153,35 +97,103 @@ Building reliable software, evaluating intelligent systems, and exploring the ha
 
 <p><img src="https://skillicons.dev/icons?i=react,vite,html,css" alt="React, Vite, HTML, CSS" /></p>
 
----
+</details>
 
-## Achievements & Leadership
+<p align="center"><sub>✦ ───────────────────────────────────────── ✦</sub></p>
 
-- **Amazon SDE Internship** — API modernization and federated GraphQL integration.
-- **IIT Indore Research Internship** — intelligent reflecting surfaces and metasurface modeling.
-- **IEEE Student Body** — Executive Member.
-- **Amateur Boxing** — Silver medal, district-level championship.
+## Built, shipped, shared
 
----
+![Project constellation](./projects.png)
 
-## GitHub Activity
+### `01` · [DeploySpecter](https://github.com/pm2m1/deployspecter)
+
+A PostgreSQL execution harness for finding data corruption during **mixed-version rolling deployments**. Explores bounded transaction interleavings, evaluates independent correctness oracles, and minimizes reproducible counterexamples. Supports AI-assisted and non-LLM test generation.
+
+**Result:** Four reproduced upstream defects in subsequent non-blind research.
+
+`Python · PostgreSQL · Docker`
+
+### `02` · [Who Wins the Conflict?](https://github.com/pm2m1/who-wins-the-conflict)
+
+A preregistered investigation of how **source attribution and parametric preferences** affect LLM evidence adoption, holding evidence content constant.
+
+**Result:** 4 open LLMs, 4,197 unique generations. On 96 fresh Qwen items, changing the source alone raised corrective-evidence adoption from 58.3% to 83.3%.
+
+`Python · PyTorch · Statistics`
+
+### `03` · [Telemedicine Backend](https://github.com/pm2m1/telemed-postgres-backend)
+
+A database-first backend with **concurrency-safe appointment scheduling**, GiST exclusion constraints, PL/pgSQL workflows, row-level security, Flyway migrations and a Spring Boot API.
+
+**Result:** Two-session concurrency race testing verifies the database booking invariant.
+
+`Java · Spring Boot · PostgreSQL`
+
+### `04` · [Axiom — Math Tutor](https://github.com/pm2m1/axiom-math-tutor)
+
+A research-oriented mathematics tutor separating **reasoning, deterministic verification and tutoring policy**. Implements benchmarked retrieval, LangGraph orchestration, SymPy verification and misconception-aware hints.
+
+**Result:** BM25, dense and hybrid retrieval baselines; deterministic checks for supported mathematical tasks.
+
+`FastAPI · Qdrant · SymPy · LangGraph`
+
+### `05` · [FPGA Block-Adaptive Canny](https://github.com/pm2m1/fpga-block-adaptive-canny)
+
+A streaming edge detector for **Xilinx Artix-7**, with fixed-point CORDIC, non-maximum suppression and block-local histogram-based thresholding.
+
+**Result:** 100 MHz routed static timing passed; 614,400 pixels with zero mismatches in the final core regression. Physical board validation not performed.
+
+`Verilog · Vivado · Artix-7`
+
+### `06` · [FaultScope-Ascon](https://github.com/pm2m1/faultscope-ascon)
+
+A pre-silicon evaluation workbench for **Ascon-AEAD128**, connecting synthesizable SystemVerilog, a Python reference, deterministic fault campaigns and temporal recomputation.
+
+**Result:** 93/93 applied faults detected in the clean-replay campaign; adversarial replay exposes countermeasure limitations.
+
+`SystemVerilog · Verilator · Yosys`
+
+### `07` · [Authorization Guard Interpretability](https://github.com/pm2m1/authorization-guard-interpretability)
+
+Exploratory LLM safety research with a formal authorization oracle, internal activation probes, scenario-disjoint validation and answer-interface diagnostics.
+
+**Result:** 864 synthetic items on Qwen3.5-9B. Conflict is decodable, but probes did not establish incremental error-prediction value over construction-aware baselines.
+
+`PyTorch · Hugging Face · Qwen`
+
+### `08` · [Multi-View ECG Learning](https://github.com/pm2m1/dmvmat-ecg)
+
+A five-view CNN for 12-lead ECG annotation classification and low-label population/hospital adaptation, evaluated on PTB-XL and CPSC.
+
+**Result:** 0.921 macro AUROC and 0.814 macro AP on PTB-XL with 212K parameters. Proposed selective adaptation did not beat full fine-tuning.
+
+`PyTorch · CNNs · Signal processing`
+
+[Explore all repositories →](https://github.com/pm2m1?tab=repositories)
+
+<p align="center"><sub>✦ ───────────────────────────────────────── ✦</sub></p>
+
+## Momentum, made visible
 
 <p align="center">
-  <a href="https://github.com/pm2m1">
-    <img src="https://github-readme-stats.vercel.app/api?username=pm2m1&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics" width="48%" />
-  </a>
-  <a href="https://github.com/pm2m1?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pm2m1&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used repository languages" width="40%" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=pm2m1&amp;show_icons=true&amp;bg_color=0a101b&amp;title_color=65c7bd&amp;text_color=dcebf4&amp;icon_color=65c7bd&amp;border_color=294052" alt="GitHub stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pm2m1&amp;layout=compact&amp;bg_color=0a101b&amp;title_color=65c7bd&amp;text_color=dcebf4&amp;border_color=294052" alt="Repository language distribution" width="41%" />
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pm2m1&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" width="70%" />
-</p>
-<p align="center"><a href="https://github.com/pm2m1">View contribution activity on GitHub →</a></p>
 
----
+<p align="center"><sub>✦ ───────────────────────────────────────── ✦</sub></p>
 
-<p align="center"><b>Build. Measure. Verify.</b><br />
-Interested in building systems that hold up under real-world constraints — from database transactions to model evaluations and hardware datapaths.</p>
+## The trail behind the work
 
-<p align="center"><a href="mailto:mishraparth787@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/parthmishra1/">LinkedIn</a> · <a href="https://github.com/pm2m1">GitHub</a></p>
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=pm2m1&amp;bg_color=0a101b&amp;color=a7c4d4&amp;line=65c7bd&amp;point=e1eef5&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution activity" /></p>
+<p align="center"><a href="https://github.com/pm2m1">View live activity on GitHub</a></p>
+
+<p align="center"><sub>✦ ───────────────────────────────────────── ✦</sub></p>
+
+<p align="center"><sub>K E E P &nbsp; T H E &nbsp; S I G N A L &nbsp; M O V I N G</sub></p>
+
+## Make something worth noticing
+
+I am interested in systems that hold up under real-world constraints — from database transactions to model evaluations and hardware datapaths. Open to 2027 new-grad engineering roles and research collaborations.
+
+<p align="center"><a href="mailto:mishraparth787@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/parthmishra1/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/pm2m1">GitHub</a></p>
+<p align="center"><sub>BUILD. MEASURE. VERIFY. · PM2M1</sub></p>
