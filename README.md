@@ -96,10 +96,7 @@ Five-view ECG classifier and domain adaptation study: 0.921 macro AUROC and 0.81
 **Frontend**  
 <img src="https://skillicons.dev/icons?i=react,vite,html,css" alt="React, Vite, HTML, CSS" height="40" />
 
-## Beyond Engineering
 
-- IEEE Student Body — Executive Member
-- Amateur boxing — District-level championship silver medalist
 
 ## GitHub Activity
 
