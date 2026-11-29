@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./wow-identity.gif" width="100%" alt="Parth Mishra — animated ASCII name and portrait" />
+  <img src="./wow-identity.gif" width="480" alt="Parth Mishra — animated ASCII name and portrait" />
 </p>
 
 <p align="center">
