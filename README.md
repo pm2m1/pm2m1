@@ -96,10 +96,7 @@ Five-view ECG classifier and domain adaptation study: 0.921 macro AUROC and 0.81
 **Frontend**  
 <img src="https://skillicons.dev/icons?i=react,vite,html,css" alt="React, Vite, HTML, CSS" height="40" />
 
+## Achievements & Leadership
 
-
-## GitHub Activity
-
-[View my GitHub contribution calendar and recent activity](https://github.com/pm2m1#js-contribution-activity)
-
-[Repositories](https://github.com/pm2m1?tab=repositories) · [Contribution history](https://github.com/pm2m1?tab=overview#user-activity-overview) · [Stars](https://github.com/pm2m1?tab=stars)
+- **IEEE Student Body, NIT Warangal** — Executive Member.
+- **Amateur Boxing** — Silver medal, district-level championship.
