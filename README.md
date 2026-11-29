@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./ascii-portrait-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./ascii-portrait-light.svg" />
-    <img src="./ascii-portrait-dark.svg" width="410" alt="Parth Mishra — terminal ASCII portrait, software engineering, AI research and systems" />
-  </picture>
+  <img src="./wow-identity.gif" width="480" alt="Parth Mishra — animated ASCII name and portrait" />
 </p>
 
 <p align="center">
